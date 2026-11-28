@@ -1,57 +1,86 @@
+# LINE Max · LINE 协议 API 与网页版
+
+**LINE Protocol · Standalone API · Web Client · Self-hosted**
+
+面向 LINE 账号接入、消息同步和业务系统集成，提供 **独立 API** 与 **网页版 + API** 两种交付方案。可在自有服务器或本地环境部署，支持 Docker 部署方案、CRM / 客服系统接入与按需定制。
+
+Self-hosted LINE protocol API and web client for messaging, contact management and business integrations.
+
+[![官网：line-max.com](https://img.shields.io/badge/Website-line--max.com-06C755?style=for-the-badge)](https://line-max.com)
+[![Telegram 咨询：@linemaxone](https://img.shields.io/badge/Telegram-%40linemaxone-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/linemaxone)
+
+**[查看交付方案](https://line-max.com/solutions/)** · **[部署方式](https://line-max.com/deployment/)** · **[邮件咨询](mailto:linemaxone@proton.me)**
+
 <p align="center">
-  <a href="https://line-max.com"><img src="cover.jpg" alt="LINE Max — Web workspace and standalone API" width="1000"></a>
+  <a href="https://line-max.com"><img src="cover.jpg" alt="LINE Max：LINE 协议 API、独立 API 与网页工作区" width="960"></a>
 </p>
 
-# LINE Max
+## 独立 API / 网页版 + API
 
-**LINE 网页工作区与独立 API。**
-
-面向自有环境部署的 LINE 通信与业务集成方案。提供「网页 + API」与「独立 API」两种交付方式，支持部署协助、业务系统接入与按需定制。
-
-Self-hosted LINE workspace and standalone API, with deployment assistance and custom integrations.
-
-**[查看官网](https://line-max.com)** · **[Telegram 咨询](https://t.me/linemaxone)** · **[邮件联系](mailto:linemaxone@proton.me)**
-
-## 选择适合你的交付方式
-
-| 方案 | 适合场景 | 内容 |
+| 方案 | 用途 | 交付内容 |
 | --- | --- | --- |
-| 网页 + API | 需要完整工作界面，也需要接入业务系统 | 网页工作区、API、接口说明与部署指引 |
-| 独立 API | 已有前端、客服系统或内部工具 | API 服务、接口说明与接入指引 |
-| 按需定制 | 有具体业务流程或部署要求 | 系统集成、界面调整、部署协助与定制评估 |
+| **独立 API** | 已有前端、CRM、客服系统或内部工具，需要接入 LINE 协议能力 | API 服务、接口文档、接入与部署指引 |
+| **网页版 + API** | 需要直接使用聊天工作区，同时保留系统集成能力 | 配套网页、API 服务、接口文档与部署指引 |
+| **按需定制** | 有专属界面、业务流程或运行环境要求 | 界面调整、业务集成、部署协助与定制评估 |
 
-## 工作区一览
+## LINE 协议与消息能力
 
-会话与联系人、好友与群组、消息与文件、通知和资料设置，集中在同一个工作区。
+| 范围 | 内容 |
+| --- | --- |
+| 账号与会话 | 扫码登录、会话状态与连接管理 |
+| 消息与同步 | 文本、图片、文件等消息，可同步的聊天记录与实时事件 |
+| 联系人与群组 | 好友资料、联系人列表与群聊相关操作 |
+| 网页工作区 | 会话搜索、消息与媒体展示、通知和资料设置 |
+| API 集成 | 通过 HTTP / REST API 与实时事件流，接入自有业务系统 |
 
-[![LINE Max 网页工作区界面示意](workspace.jpg)](https://line-max.com/#product)
+具体功能、协议兼容范围与账号可用性，需在交付前按目标环境确认。
+
+## 网页版界面
+
+[![LINE Max 网页版：会话列表、群聊、消息与文件](workspace.jpg)](https://line-max.com/#product)
 
 <details>
-<summary>查看消息与文件界面</summary>
+<summary>展开查看消息与媒体界面</summary>
 
-![LINE Max 消息与文件界面示意](conversation.jpg)
+![LINE Max Web Client：消息、图片与文件界面](conversation.jpg)
 
 </details>
 
-*以上为使用虚构资料制作的界面示意。具体功能与兼容范围请在交付前确认。*
+*截图使用虚构资料制作。*
 
-## 部署、集成与升级
+## 部署方式：Linux / Docker / 本地环境
 
-- **独立部署**：可选择 Docker、服务器或本地环境，具体运行条件在交付前确认。
-- **系统接入**：通过 API 接入已有业务流程，不限定你的前端界面。
-- **按需定制**：可沟通界面、业务集成及 Electron 桌面封装等需求。
-- **维护升级**：按实际需要安排版本更新；已购客户可咨询后续升级优惠，范围与费用提前确认。
+| 方式 | 适用环境 | 说明 |
+| --- | --- | --- |
+| **Linux 直接运行** | 自有服务器、本地 Linux | 当前标准运行包提供 x64 / ARM64 版本，包含匹配运行时 |
+| **Docker 部署** | 服务器或本地容器环境 | 按目标环境确认镜像、数据目录与网络配置 |
+| **现有系统接入** | Node.js 等后端、CRM、客服系统、自有前端 | 调用独立 API，沿用自己的界面与业务流程 |
 
-## 咨询与体验
+Windows / macOS 本地使用需先确认容器或适配方案；Electron 桌面封装可单独评估定制。
 
-在线体验的开放状态以官网为准。咨询时可以直接说明需要「网页 + API」还是「独立 API」，以及计划使用的部署环境。
+正式交付可在自己的环境独立部署，**永久使用已交付版本，不依赖官网远程激活**。平台协议变化可能需要兼容性更新，后续版本与维护范围另行确认；已购客户可咨询升级优惠。
 
-| 联系方式 | 地址 |
-| --- | --- |
-| 官网 | [line-max.com](https://line-max.com) |
-| Telegram | [@linemaxone](https://t.me/linemaxone) |
-| 邮箱 | [linemaxone@proton.me](mailto:linemaxone@proton.me) |
+## 购买、部署与定制咨询
+
+**[官网：line-max.com](https://line-max.com)**  
+**[Telegram：@linemaxone](https://t.me/linemaxone)**  
+**[邮箱：linemaxone@proton.me](mailto:linemaxone@proton.me)**
+
+联系时说明需要「独立 API」还是「网页版 + API」，以及计划部署的系统与环境。在线体验开放状态以官网为准。
+
+<details>
+<summary>English overview</summary>
+
+LINE Max provides a commercial, self-hosted LINE protocol solution with two delivery options: a **standalone REST API** for existing applications, or a **web client + API** for a complete messaging workspace.
+
+- **Integration:** connect LINE messaging, contacts and supported chat synchronization to your CRM, customer support platform or internal tools.
+- **Deployment:** Linux servers, Docker and local environments; confirm the operating system and architecture before delivery.
+- **Services:** deployment assistance, custom integrations, UI customization and upgrade options.
+
+Visit **[line-max.com](https://line-max.com)** or contact **[Telegram @linemaxone](https://t.me/linemaxone)** for availability, delivery scope and compatibility.
+
+</details>
 
 ---
 
-本仓库用于产品介绍与公开联系，商业交付内容另行确认。LINE Max 是独立产品，非 LINE 官方服务；LINE 商标归其权利人所有。
+本仓库为商业产品介绍，不包含可直接部署的程序或产品源码。LINE Max 为独立、非官方产品，与 LINE / LY Corporation 无隶属或背书关系；相关商标归各自权利人所有。
